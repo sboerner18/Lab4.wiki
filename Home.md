@@ -1,6 +1,5 @@
 # Lab 4 Part 2 : Classification Models
 
-
 	For this lab I got Spark to run three different classification models. Doing this I ran into many issues and in the end, am not sure that I have the desired output. But, nonetheless, I have some output that I am ready to show you today. I look forward to learning this in the coming class, as I feel that I was unable to get a solid grasp on it during the days that I have spent trying to get the code working. 
 	With all this code it is pretty much just the code from spark.apache.org. It was a challenge just to get the example code running properly. I spent many an hour trying to get the models to work using one of the provided datasets, but the format of the datasets didn’t allow for easy molding into the algorithms. I also didn’t know which field we were trying to predict for either of the two datasets, so I was left a little confused there. I have left the code for my attempts commented below the sample code that I have managed to get running. I will try and explain the example code in the following lines.
 
