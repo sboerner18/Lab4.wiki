@@ -5,8 +5,11 @@
 **Naïve Bayes**
 Confusion Matrix: 7.0  1.0   
     0.0  19.0
+
 Accuracy: 96.2%
+
 Precision: .95
+
 Recall: .875
 
 ![](https://github.com/sboerner18/Lab4/blob/master/captures/DataSetup.PNG?raw=true)
@@ -17,8 +20,11 @@ Naïve Bayes is useful on large datasets. The dataset that we used was pretty la
 **Decision Tree**
 Confusion Matrix: 9.0  0.0   
     0.0  22.0
+
 Accuracy: 95.2%
+
 Precision: 1.0
+
 Recall: 1.0
 
 ![](https://github.com/sboerner18/Lab4/blob/master/captures/decisionsettings.PNG?raw=true)
@@ -29,8 +35,11 @@ These are the settings that were used for the decision tree. These are pretty st
 **Random Forest**
 Confusion Matrix: 14.0  0.0   
     1.0   12.0  
+
 Accuracy: 96.3%
+
 Precision:93%
+
 Recall: 92.3%
 
 ![](https://github.com/sboerner18/Lab4/blob/master/captures/randomsettings.PNG?raw=true)
